@@ -1,0 +1,38 @@
+{
+	"editor.snippetSuggestions": "top",
+	"editor.quickSuggestions": {
+		"other": true,
+		"comments": false,
+		"strings": true
+	},
+	"editor.suggestOnTriggerCharacters": true,
+	"editor.inlineSuggest.enabled": true,
+	"editor.acceptSuggestionOnEnter": "on",
+	"editor.wordBasedSuggestions": "allDocuments"
+
+	,
+	// show snippet suggestions and allow snippets to appear with quick suggestions
+	"editor.suggest.showSnippets": true,
+	"editor.suggest.snippetsPreventQuickSuggestions": false,
+
+	// Emmet expansion helpful for Tailwind class editing
+	"emmet.triggerExpansionOnTab": true,
+	"emmet.includeLanguages": {
+		"javascript": "javascriptreact",
+		"javascriptreact": "html",
+		"typescript": "typescriptreact",
+		"typescriptreact": "html"
+	},
+
+	// Tailwind CSS IntelliSense settings
+	"tailwindCSS.emmetCompletions": true,
+	"tailwindCSS.includeLanguages": {
+		"javascript": "javascript",
+		"javascriptreact": "html",
+		"typescript": "typescript",
+		"typescriptreact": "html",
+		"html": "html"
+	},
+	// If your tailwind config is in frontend/, point the extension to it
+	"tailwindCSS.experimental.configFile": "frontend/tailwind.config.js"
+}
